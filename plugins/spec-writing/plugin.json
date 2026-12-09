@@ -1,0 +1,19 @@
+{
+  "name": "spec-writing",
+  "displayName": "Spec Writing (training)",
+  "description": "Requirements analyst agent and skills for turning meeting notes and interviews into feature specs and user stories. Training use only.",
+  "version": "0.2.0",
+  "author": {
+    "name": "Siili Solutions"
+  },
+  "repository": "https://dnae.ghe.com/ORG/agentic-training-marketplace",
+  "keywords": [
+    "training",
+    "requirements",
+    "feature-spec",
+    "user-stories",
+    "non-developers"
+  ],
+  "skills": ["./skills/"],
+  "agents": ["./agents/requirements-analyst.agent.md"]
+}

@@ -1,0 +1,19 @@
+{
+  "name": "spec-review",
+  "displayName": "Spec Review (training)",
+  "description": "Spec reviewer agent and skills for finding gaps, conflicts, open questions and data classification issues before a pull request. Training use only.",
+  "version": "0.2.0",
+  "author": {
+    "name": "Siili Solutions"
+  },
+  "repository": "https://dnae.ghe.com/ORG/agentic-training-marketplace",
+  "keywords": [
+    "training",
+    "review",
+    "feature-spec",
+    "data-classification",
+    "non-developers"
+  ],
+  "skills": ["./skills/"],
+  "agents": ["./agents/spec-reviewer.agent.md"]
+}

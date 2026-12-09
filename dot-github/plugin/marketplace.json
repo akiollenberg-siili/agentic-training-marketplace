@@ -1,0 +1,35 @@
+{
+  "name": "agentic-training-marketplace",
+  "owner": {
+    "name": "Aki Ollenberg",
+    "email": "aki.ollenberg@siili.com"
+  },
+  "description": "Training plugins for the Agentic Tools for Non-Developers course: write and review feature specs with Copilot agents. Training use only.",
+  "version": "0.2.0",
+  "metadata": {
+    "description": "Training plugins for the Agentic Tools for Non-Developers course. Training use only.",
+    "version": "0.2.0"
+  },
+  "plugins": [
+    {
+      "name": "spec-writing",
+      "description": "Requirements analyst agent and skills for turning meeting notes into feature specs and user stories.",
+      "version": "0.2.0",
+      "author": {
+        "name": "Siili Solutions"
+      },
+      "source": "./plugins/spec-writing",
+      "category": "productivity"
+    },
+    {
+      "name": "spec-review",
+      "description": "Spec reviewer agent and skills for finding gaps, conflicts, open questions and data classification issues.",
+      "version": "0.2.0",
+      "author": {
+        "name": "Siili Solutions"
+      },
+      "source": "./plugins/spec-review",
+      "category": "productivity"
+    }
+  ]
+}
